@@ -4,7 +4,7 @@ Golauncher themes are in plain YAML format, to run golauncher with a theme, run:
 golauncher --theme <file.yaml>
 ```
 
-A theme example is for example:
+An example theme:
 
 ```yaml
 Colors:
@@ -20,4 +20,4 @@ Sizes:
   iconInline: 5.0
 ```
 
-For a list of all available keywords, [see here](https://github.com/andydotxyz/fyne/blob/7e37c42a1748800c042d70b39f8c31d5d545c677/theme/theme.go#L46)
+For a list of all available keywords, [see here](https://github.com/andydotxyz/fyne/blob/7e37c42a1748800c042d70b39f8c31d5d545c677/theme/theme.go#L46). For a some examples, see the gallery or the [theme](https://github.com/mudler/golauncher/tree/master/themes) directory.
