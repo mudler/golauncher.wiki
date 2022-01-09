@@ -18,6 +18,6 @@ Colors:
   hover: "#008f11"
 Sizes:
   iconInline: 5.0
-``
+```
 
 For a list of all available keywords, [see here](https://github.com/andydotxyz/fyne/blob/7e37c42a1748800c042d70b39f8c31d5d545c677/theme/theme.go#L46)
