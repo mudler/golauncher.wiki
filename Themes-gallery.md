@@ -1,3 +1,6 @@
+In this section there are a list of themes that can be used with golauncher.
+
+To use them, simply save the content in the code snippet locally, and run it with `golauncher --theme <file.yaml>`.
 
 ## `matrix`
 
