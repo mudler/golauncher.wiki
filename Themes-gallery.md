@@ -30,5 +30,6 @@ To use them, simply save the content in the code snippet locally, and run it wit
 ## `blue_light`
 
 ![theme_light](https://user-images.githubusercontent.com/2420543/148819698-eaad5652-1adf-4bc7-a4db-b68c4e902985.png)
+
 [Theme source](https://github.com/mudler/golauncher/blob/master/themes/blue_light.yaml)
 
