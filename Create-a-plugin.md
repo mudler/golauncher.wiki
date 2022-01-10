@@ -53,5 +53,5 @@ The plugin must return always a JSON payload in the standard output, even if emp
 The payload have 2 fields that can be optionally used: `state` and `error`.
 
 - `state`, if not empty, a INFO notification is displayed to the user with the content of `state`
-- `error`, if not empty, a ERROR notification is displayed to the user with the content of `state`
+- `error`, if not empty, a ERROR notification is displayed to the user with the content of `error`
 
